@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+runs/
+toy/
+prep/
+*.pth
+*.pt
+*.npy
+*.npz
