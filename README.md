@@ -2,7 +2,7 @@
 
 Training code for the paper
 
-> **Task-Specific Data and Network Design for Multitask Detection of Paleokarst Caves, Channels, and Strike-Slip Faults in Seismic Data**
+> **Geology-Informed Data and Network Design for Multitask Detection of Paleokarst Caves, Channels, Strike-Slip Faults, and En Echelon Faults**
 
 The method detects three kinds of paleokarst targets in 3-D post-stack seismic data, and each target gets a task whose form follows its geological setting:
 
@@ -14,7 +14,7 @@ The method detects three kinds of paleokarst targets in 3-D post-stack seismic d
 
 The cave and channel heads share one SwinUNETR backbone (the *cave-channel task branch*); the faults have their own two-stage *fault task branch*.
 
-This repository contains the **training code only**. The synthetic training data, the field data, and the trained weights are not released.
+This repository contains the **training code only**. The synthetic training data and trained network weights are available from the authors upon reasonable request.
 
 ## Layout
 
